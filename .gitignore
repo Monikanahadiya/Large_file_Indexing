@@ -4,9 +4,11 @@
 # Logs
 *.log
 
-# IDE folders
-.idea/
+# VS Code settings
 .vscode/
+
+# IntelliJ settings (in case you open it there)
+.idea/
 
 # OS generated files
 .DS_Store
@@ -15,3 +17,6 @@ Thumbs.db
 # Output folders
 out/
 bin/
+
+# Dependency folder (if not required in repo)
+lib/
