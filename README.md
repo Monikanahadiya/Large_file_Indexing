@@ -54,6 +54,6 @@ This Java-based project reads a large text file and efficiently indexes every wo
 ##  Author
 
 **Monika**  
-B.Tech CSE @ The NorthCap University   
+B.Tech, CSE (Data Science)  
 Linkedin: [https://www.linkedin.com/in/monika-nahadiya-a99558289/] 
 Email: [monikanahadiya@gmail.com]
